@@ -95,7 +95,7 @@ async def main():
     dp = Dispatcher()
 
     # Реєстрація обробників
-    dp.message.register(handle_start, types.Command(commands=["start"]))
+    dp.message.register(handle_start, types.BotCommand(commands=["start"]))
 
     # Запуск бота (використання Long Polling)
     try:
